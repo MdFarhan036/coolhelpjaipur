@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#063c81"><title>Cool Help Admin</title><link rel="stylesheet" href="admin.css"></head>
+<body>
+<div id="loginView" class="login-shell" hidden><form id="loginForm" class="login-card"><img src="/admin-assets/CoolHelp.webp" alt="Cool Help"><span class="eyebrow">ADMINISTRATION</span><h1>Welcome back</h1><p>Sign in to manage the Cool Help website.</p><label>Email address<input name="email" type="email" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button class="primary-btn" type="submit">Sign in <span>→</span></button><p class="form-message" id="loginMessage" aria-live="polite"></p></form></div>
+<div id="appView" class="app-shell" hidden>
+<aside class="sidebar" id="sidebar"><div class="brand"><img src="/admin-assets/CoolHelp.webp" alt="Cool Help"><span>ADMIN</span></div><div class="side-label">WORKSPACE</div><nav id="sideNav">
+<button class="nav-item active" data-view="dashboard"><b>▦</b> Dashboard</button>
+<button class="nav-item" data-view="enquiries"><b>▤</b> Enquiries <i id="newLeadBadge"></i></button>
+<button class="nav-item" data-view="services"><b>⌘</b> Services</button>
+<button class="nav-item" data-view="articles"><b>▧</b> Blog articles</button>
+<button class="nav-item" data-view="pages"><b>▣</b> Website pages</button>
+<button class="nav-item" data-view="reviews"><b>☆</b> Reviews</button>
+<button class="nav-item" data-view="media"><b>▧</b> Media library</button>
+<button class="nav-item" data-view="settings"><b>⚙</b> Settings</button>
+<button class="nav-item super-only" data-view="users"><b>♙</b> Admin users</button>
+</nav><div class="sidebar-bottom"><div class="user-avatar" id="userInitial">A</div><div class="user-meta"><strong id="userName">Administrator</strong><small id="userRole">Super Admin</small></div><button id="logoutBtn" title="Sign out">↗</button></div></aside>
+<main class="main-area"><header class="top-header"><button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button><div><small>COOL HELP / ADMIN</small><h1 id="viewTitle">Dashboard</h1></div><div class="header-right"><span class="status-dot"></span><span>System connected</span><button class="refresh-btn" id="refreshBtn" title="Refresh">↻</button></div></header>
+<div id="toast" class="toast" role="status"></div><section id="viewRoot" class="view-root"></section>
+<footer class="admin-footer">Cool Help Administration <span>·</span> Secure workspace</footer></main></div>
+<script src="admin.js"></script></body></html>

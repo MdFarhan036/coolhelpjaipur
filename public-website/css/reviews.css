@@ -1,0 +1,42 @@
+/* Reviews / feedback page — official Cool Help palette */
+.reviews-hero{padding:78px 0 72px;color:#fff;background:linear-gradient(115deg,#063c81,#0666a9 62%,#3a81b6);text-align:center}
+.reviews-hero-inner{max-width:850px}.reviews-hero h1{font:800 clamp(42px,5.5vw,64px)/1.08 Manrope;letter-spacing:-.05em;margin:20px 0}
+.reviews-hero h1 em,.commitment-inner h2 em{font-style:normal;color:#c0ddf1}
+.reviews-hero p{max-width:660px;margin:0 auto 25px;color:#e0f0fb;font-size:15px;line-height:1.8}
+.reviews-hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.review-proof{display:inline-flex;align-items:center;gap:11px;text-align:left;margin-top:34px;padding:12px 17px;border:1px solid #ffffff38;border-radius:13px;background:#ffffff12}
+.proof-mark{font-size:23px;color:#c0ddf1}.review-proof b,.review-proof small{display:block}.review-proof b{font:800 11px Manrope}.review-proof small{font-size:10px;color:#d7eafa;margin-top:3px}
+.reviews-principles{padding:75px 0 80px}.principle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.principle-card{position:relative;padding:27px;border:1px solid #dfebf4;border-radius:17px;background:#fff;box-shadow:0 10px 28px #063c8108}
+.principle-card>span{position:absolute;right:22px;top:20px;color:#a8c7dc;font:800 12px Manrope}
+.principle-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#eef7fc;color:#0666a9;font-size:23px}
+.principle-card h3{font:800 16px Manrope;margin:19px 0 7px}.principle-card p{font-size:11px;line-height:1.8;color:#647b8f;margin:0}
+.feedback-section{padding:80px 0;background:linear-gradient(180deg,#f3f9fd,#fff)}
+.feedback-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px;align-items:start}
+.feedback-copy h2{font:800 clamp(36px,4vw,48px)/1.1 Manrope;letter-spacing:-.045em;margin:14px 0}
+.feedback-copy h2 em{font-style:normal;color:#0666a9}
+.feedback-copy>p{font-size:13px;line-height:1.85;color:#60758a}
+.feedback-note{display:flex;gap:12px;padding:15px;margin:25px 0;border-radius:13px;background:#eaf5fc;color:#0666a9}
+.feedback-note span{font-size:18px}.feedback-note p{font-size:10px;line-height:1.7;color:#48677f;margin:0}
+.text-link{font-size:11px;font-weight:800;color:#0666a9}
+.feedback-form{padding:29px;background:#fff;border:1px solid #e1edf5;border-radius:21px;box-shadow:0 18px 45px #063c8110}
+.feedback-form h3{font:800 21px Manrope;margin:0 0 5px}.feedback-form>p:first-of-type{font-size:10px;color:#8295a5;margin:0 0 20px}
+.feedback-form>label{display:block;font-size:11px;font-weight:700;color:#29435a;margin-bottom:14px}
+.feedback-form input[type=text],.feedback-form select,.feedback-form textarea{display:block;width:100%;margin-top:6px;padding:12px 13px;border:1px solid #dceaf4;border-radius:9px;outline:0;background:#fbfdff;color:#102b46;font:400 12px "DM Sans",sans-serif;resize:vertical}
+.feedback-form input:focus,.feedback-form select:focus,.feedback-form textarea:focus{border-color:#3a81b6;box-shadow:0 0 0 3px #87bbde33}
+.feedback-form fieldset{border:0;padding:0;margin:2px 0 17px}.feedback-form legend{font-size:11px;font-weight:700;color:#29435a;margin-bottom:9px}
+.rating-options{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.rating-options label{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 3px;border:1px solid #e0ebf3;border-radius:10px;cursor:pointer}
+.rating-options input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.rating-options span{font-size:20px;color:#9bb1c2}.rating-options small{font-size:9px;color:#647b8f;text-align:center}
+.rating-options label:has(input:checked){border-color:#0666a9;background:#eef7fc}.rating-options label:has(input:checked) span{color:#e2a62b}
+.rating-options label:focus-within{outline:2px solid #87bbde}
+.feedback-form .permission-check{display:flex;align-items:flex-start;gap:9px;font-weight:500;line-height:1.6;color:#60758a}
+.permission-check input{margin:2px 0 0;accent-color:#0666a9;flex:0 0 auto}
+.feedback-submit{width:100%;margin-top:3px}.feedback-status{font-size:10px;line-height:1.6;color:#71869a;margin:10px 0 0}
+.review-commitment{padding:55px 0;background:linear-gradient(110deg,#063c81,#0666a9);color:#fff}
+.commitment-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.commitment-inner h2{font:800 clamp(30px,3.5vw,40px)/1.1 Manrope;letter-spacing:-.04em;margin:12px 0}
+.commitment-inner p{font-size:12px;color:#d6eafa;margin:0;max-width:540px}
+@media(max-width:900px){.feedback-grid{gap:35px}}
+@media(max-width:700px){.reviews-hero{padding:58px 0 60px}.reviews-hero h1{font-size:42px}.reviews-hero p{font-size:13px}.reviews-principles{padding:55px 0}.principle-grid{grid-template-columns:1fr}.principle-card{padding:22px}.feedback-section{padding:58px 0}.feedback-grid{grid-template-columns:1fr;gap:30px}.feedback-copy h2{font-size:37px}.feedback-form{padding:21px}.rating-options{gap:4px}.rating-options label{padding:8px 1px}.rating-options small{font-size:8px}.review-commitment{padding:45px 0}.commitment-inner{align-items:flex-start;flex-direction:column}}

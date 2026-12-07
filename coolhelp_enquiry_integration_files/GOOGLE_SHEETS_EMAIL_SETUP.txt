@@ -1,0 +1,52 @@
+COOL HELP: GOOGLE SHEETS + EMAIL + WHATSAPP ENQUIRY SETUP
+
+WHAT IS ALREADY CONNECTED IN THIS PROJECT
+- All website enquiry forms (homepage callback, contact, AC repair, installation,
+  uninstallation, gas filling, cleaning, AMC, VRF/VRV, cassette, ductable and
+  commercial HVAC) now use one shared integration handler.
+- On submit, the visitor is directed to WhatsApp with the form details.
+- The same details are posted to a Google Apps Script endpoint, which appends
+  them to a Google Sheet and emails the Cool Help inbox.
+- If a customer email field is supplied on the form, Apps Script also sends
+  the customer a short acknowledgement.
+
+ONE-TIME GOOGLE SETUP
+1. Create a Google Sheet named "Cool Help Enquiries".
+2. In that sheet, open Extensions > Apps Script.
+3. Replace the editor contents with the code in GOOGLE_APPS_SCRIPT.gs.
+4. Save the Apps Script project.
+5. Choose Deploy > New deployment.
+6. Select type "Web app".
+7. Set "Execute as" to Me.
+8. Set "Who has access" to Anyone. This is needed for public website visitors.
+9. Deploy and authorize the requested Google permissions (Sheets and email).
+10. Copy the Web app URL ending in /exec.
+
+ADD THE ENDPOINT TO THE WEBSITE
+Open public-website/js/enquiry-config.js and replace:
+  PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE
+with the deployed /exec URL, keeping the quotes.
+
+DEPLOY
+Upload the complete public-website folder with its css, js and assets folders.
+Do not upload the Apps Script file to the public website; paste it into Apps Script.
+Keep the Google Sheet private; only the Apps Script web app receives form submissions.
+
+EMAIL DESTINATION
+The notification email is set to coolhelpjaipur@gmail.com in GOOGLE_APPS_SCRIPT.gs.
+Change NOTIFICATION_EMAIL if enquiries should go to a different inbox.
+
+IMPORTANT TEST
+After deployment and URL configuration:
+- Submit a test enquiry from the live website.
+- Confirm a new row appears in the "Enquiries" tab.
+- Confirm the notification email arrives (check Spam once).
+- Confirm WhatsApp opens with the same form details.
+The browser uses a no-cors request to Apps Script, so the page cannot read the
+Apps Script response. A success message on the website is therefore not proof
+that the Sheet/email succeeded; verify the test row and email in Google.
+
+SECURITY NOTE
+The Apps Script URL is public by design. Add spam protection/rate limiting before
+promoting the site if it starts receiving unwanted submissions. Never put Google
+account passwords, private API keys, or service-account credentials in frontend JS.

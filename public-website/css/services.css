@@ -1,0 +1,63 @@
+/* Services listing page — Cool Help logo palette */
+.services-hero{position:relative;overflow:hidden;padding:70px 0 78px;color:#fff;background:linear-gradient(112deg,#063c81,#075b9c 58%,#3a81b6)}
+.services-hero-glow{position:absolute;inset:0;background:radial-gradient(circle at 78% 15%,#c0ddf144,transparent 30%),radial-gradient(circle at 0 100%,#87bbde30,transparent 35%)}
+.services-hero-grid{position:relative;display:grid;grid-template-columns:1fr .9fr;gap:60px;align-items:center}
+.services-hero h1{font:800 clamp(43px,5.2vw,64px)/1.08 Manrope,sans-serif;letter-spacing:-.05em;margin:19px 0}
+.services-hero h1 em{font-style:normal;color:#c0ddf1}
+.services-hero-copy>p{max-width:520px;color:#e0f0fb;font-size:16px;margin:0 0 27px}
+.services-hero-photo{height:370px;position:relative;border-radius:32px 32px 32px 105px;background:linear-gradient(0deg,#063c8140,transparent 55%),url("https://images.unsplash.com/photo-1631545806609-9c2d8c3b0c2f?auto=format&fit=crop&w=1100&q=85") center/cover;border:1px solid #ffffff70;box-shadow:0 28px 60px #001d3c44}
+.service-hero-bubble{position:absolute;left:-28px;bottom:22px;background:#fff;color:#102b46;border-radius:16px;padding:13px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 12px 30px #001d3c30}
+.service-hero-bubble>span{width:42px;height:42px;border-radius:13px;background:#eef7fc;color:#0666a9;display:grid;place-items:center;font-size:23px}
+.service-hero-bubble b,.service-hero-bubble small{display:block}.service-hero-bubble b{font:800 13px Manrope}.service-hero-bubble small{font-size:11px;color:#60758a}
+.service-intro{padding:62px 0 35px}.service-intro-inner{display:flex;justify-content:space-between;align-items:end;gap:50px}.service-intro h2,.faq-layout h2{font:800 clamp(32px,4vw,45px)/1.12 Manrope,sans-serif;letter-spacing:-.045em;margin:12px 0 0}.service-intro h2 em,.faq-layout h2 em{font-style:normal;color:#0666a9}.service-intro-inner>p{max-width:430px;color:#60758a;font-size:14px;margin:0 0 5px;line-height:1.8}
+.services-list-section{padding:25px 0 88px}.services-list-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service-detail-card{overflow:hidden;border:1px solid #dceaf4;border-radius:20px;background:#fff;box-shadow:0 8px 28px #063c810b;transition:transform .25s,box-shadow .25s}
+.service-detail-card:hover{transform:translateY(-5px);box-shadow:0 18px 45px #063c811a}
+.service-detail-image{display:block;height:190px;background-position:center;background-size:cover;position:relative}
+.service-detail-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#063c8140,transparent 60%)}
+.detail-repair{background-image:url("https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=85")}
+.detail-install{background-image:url("https://images.unsplash.com/photo-1631545806609-9c2d8c3b0c2f?auto=format&fit=crop&w=800&q=85")}
+.detail-uninstall{background-image:url("https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=85")}
+.detail-gas{background-image:url("https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=85")}
+.detail-clean{background-image:url("https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=85")}
+.detail-amc{background-image:url("https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=800&q=85")}
+.service-detail-body{padding:22px 23px 24px}
+.detail-number{font-size:9px;letter-spacing:.15em;color:#3a81b6;font-weight:800}
+.service-detail-body h3{font:800 20px Manrope;margin:8px 0}
+.service-detail-body>p{font-size:12px;line-height:1.75;color:#60758a;min-height:63px;margin:0 0 13px}
+.service-detail-body ul{list-style:none;margin:0 0 18px;padding:0;border-top:1px solid #e7f0f6}
+.service-detail-body li{font-size:11px;color:#49647d;padding:8px 0 8px 17px;border-bottom:1px solid #edf3f8;position:relative}
+.service-detail-body li:before{content:"✓";position:absolute;left:0;color:#0666a9;font-weight:800}
+.detail-link{font-size:12px;color:#0666a9;font-weight:800}.detail-link b{margin-left:8px}
+.commercial-band{padding:75px 0;background:#eef7fc}
+.commercial-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.commercial-image{height:330px;border-radius:25px;background:url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85") center/cover;box-shadow:0 18px 45px #063c8118}
+.commercial-copy h2{font:800 clamp(32px,4vw,44px)/1.12 Manrope;letter-spacing:-.045em;margin:13px 0}
+.commercial-copy h2 em{font-style:normal;color:#0666a9}
+.commercial-copy p{font-size:14px;color:#60758a;line-height:1.8;margin:0 0 23px;max-width:480px}
+.service-faq-section{padding:84px 0}
+.faq-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:75px;align-items:start}
+.faq-layout h2{margin:13px 0 16px}
+.faq-layout>div:first-child>p{font-size:13px;color:#60758a;line-height:1.8;margin:0 0 18px}
+.faq-list details{border-bottom:1px solid #dceaf4;padding:0 0 17px;margin-bottom:17px}
+.faq-list summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:15px;font:700 14px Manrope;color:#102b46}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary span{color:#0666a9;font-size:20px;transition:transform .2s}
+.faq-list details[open] summary span{transform:rotate(45deg)}
+.faq-list details p{font-size:12px;line-height:1.8;color:#60758a;margin:12px 30px 0 0}
+.services-cta{padding:60px 0;background:linear-gradient(110deg,#063c81,#0666a9);color:#fff}
+.services-cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.services-cta h2{font:800 clamp(30px,4vw,43px)/1.1 Manrope;letter-spacing:-.04em;margin:13px 0}
+.services-cta h2 em{font-style:normal;color:#c0ddf1}
+.services-cta p{font-size:13px;color:#d6eafa;margin:0}
+.services-cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.services-hero-grid{gap:35px}.services-list-grid{grid-template-columns:repeat(2,1fr)}.faq-layout{gap:40px}.commercial-grid{gap:38px}}
+@media(max-width:700px){.services-hero{padding:52px 0 65px}.services-hero-grid{grid-template-columns:1fr;gap:32px}.services-hero h1{font-size:42px}.services-hero-copy>p{font-size:14px}.services-hero-photo{height:270px;margin-left:16px}.service-hero-bubble{left:-16px}.service-intro{padding:48px 0 24px}.service-intro-inner{display:block}.service-intro h2,.faq-layout h2{font-size:34px}.service-intro-inner>p{margin-top:17px}.services-list-section{padding-bottom:60px}.services-list-grid{grid-template-columns:1fr;gap:16px}.service-detail-image{height:190px}.service-detail-body>p{min-height:0}.commercial-band{padding:58px 0}.commercial-grid{grid-template-columns:1fr;gap:30px}.commercial-image{height:250px}.commercial-copy h2{font-size:34px}.service-faq-section{padding:60px 0}.faq-layout{grid-template-columns:1fr;gap:32px}.services-cta-inner{align-items:flex-start;flex-direction:column}.services-cta-actions{width:100%}.services-cta-actions .btn{flex:1}}
+
+.detail-commercial{background-image:url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=85")}
+
+/* Specialised air-conditioning service cards */
+.detail-vrf,.detail-vrv,.detail-cassette,.detail-ductable{background-color:#eaf4fb;background-image:linear-gradient(135deg,#063c81,#3a81b6 58%,#87bbde)}
+.detail-vrv{background-image:linear-gradient(135deg,#0b4b8e,#0666a9 55%,#c0ddf1)}
+.detail-cassette{background-image:linear-gradient(135deg,#174d78,#3a81b6 55%,#c0ddf1)}
+.detail-ductable{background-image:linear-gradient(135deg,#063c81,#2c729f 55%,#87bbde)}
