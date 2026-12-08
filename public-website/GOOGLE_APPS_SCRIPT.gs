@@ -63,7 +63,7 @@ function saveEnquiry(data) {
   ].join("\n");
   MailApp.sendEmail({to: NOTIFICATION_EMAIL, subject: subject, body: body, name: "Cool Help Website"});
 
-  if (data.email && /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(data.email)) {
+  if (data.email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
     MailApp.sendEmail({
       to: data.email,
       subject: "We received your enquiry - Cool Help",
