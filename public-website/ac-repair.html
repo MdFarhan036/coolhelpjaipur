@@ -157,4 +157,6 @@
 (()=>{const btn=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');btn?.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open))});nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn?.setAttribute('aria-expanded','false')}));document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('repairRequest')?.addEventListener('submit',e=>{e.preventDefault();const f=e.currentTarget;if(!f.reportValidity())return;const d=new FormData(f);const msg=['Hello Cool Help, I want to enquire about AC repair / servicing.','',`Name: ${d.get('name')}`,`Mobile: ${d.get('phone')}`,`Area: ${d.get('area')}`,`AC type: ${d.get('acType')}`,`Problem / service: ${d.get('problem')}`,`Details: ${d.get('details')||'Not provided'}`].join('\\n');window.open('https://wa.me/919660448255?text='+encodeURIComponent(msg),'_blank','noopener,noreferrer');document.getElementById('formMessage').textContent='WhatsApp opened with your enquiry. Please press Send there to share your request.'})})();
 </script>
   <script src="js/form-validation.js"></script>
+  <script src="js/enquiry-config.js"></script>
+  <script src="js/enquiry-integrations.js"></script>
 </body></html>
