@@ -14,3 +14,24 @@
 @media(max-width:900px){.main-nav{gap:16px;font-size:12px}.hero-grid{gap:30px}.hero-visual{height:370px}.trust-cell{justify-content:flex-start;padding:0 10px}.about-grid{gap:35px}.footer-main{gap:25px}}
 @media(max-width:700px){.container{width:min(100% - 32px,560px)}.topbar-inner{min-height:34px}.topbar-inner>span{display:none}.topbar-inner,.topbar-right{justify-content:center}.topbar-right{gap:14px;font-size:10px}.nav-wrap{height:72px}.brand img{width:118px;height:65px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:72px;left:0;right:0;padding:18px 22px 24px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 18px 25px #063c8114;flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav>a{padding:12px 4px;border-bottom:1px solid #edf3f8}.main-nav .nav-cta{text-align:center;margin-top:12px;padding:12px}.hero{padding:48px 0 65px}.hero-grid{grid-template-columns:1fr;gap:32px}.hero h1{font-size:43px}.hero-copy>p{font-size:15px}.hero-proof{gap:12px;margin-top:30px}.proof-item strong{font-size:18px}.proof-item span{font-size:9px}.hero-visual{height:300px;margin:0 8px 0 22px}.photo-main{inset:0 10px 12px 0;border-radius:25px 25px 25px 75px}.floating-card{left:-18px;padding:10px 13px}.blue-stamp{width:82px;height:82px;right:-15px;top:12px}.blue-stamp b{font-size:15px}.trust-grid{grid-template-columns:1fr 1fr;gap:18px;padding:24px 0}.trust-cell{border:0;padding:0;gap:9px}.trust-icon{width:36px;height:36px;font-size:19px}.trust-cell strong{font-size:11px}.trust-cell small{font-size:9px}.section{padding:65px 0}.section-heading{margin-bottom:30px}.section-heading h2,.about-copy h2{font-size:34px}.service-grid{grid-template-columns:1fr 1fr;gap:12px}.service-image{height:125px}.service-content{padding:21px 14px 16px}.service-content h3{font-size:14px}.service-content p{font-size:11px;min-height:55px}.service-symbol{left:13px;width:39px;height:39px;top:-20px}.card-link{font-size:10px}.about-band{padding:58px 0}.about-grid{grid-template-columns:1fr;gap:35px}.about-photo{height:270px;margin-right:12px}.about-copy p{font-size:14px}.benefit-grid{grid-template-columns:1fr;gap:12px}.benefit{padding:22px}.benefit h3{margin:17px 0 6px}.booking-section{padding:60px 0}.booking-grid{grid-template-columns:1fr;gap:32px}.booking-form{padding:22px}.footer-main{grid-template-columns:1fr 1fr;gap:28px 20px}.footer-brand{grid-column:1/-1}.footer-bottom{gap:10px;flex-direction:column}.floating-whatsapp{width:48px;height:48px;right:15px;bottom:15px}}
 @media(max-width:380px){.hero h1{font-size:37px}.service-grid{grid-template-columns:1fr}.service-image{height:165px}.service-content p{min-height:0}.hero-proof{gap:8px}.proof-line{height:28px}}
+
+/* Cool Help global polish — shared by all public pages */
+:root{--content-width:1160px;--focus-ring:0 0 0 4px rgba(58,129,182,.22)}
+::selection{background:#c0ddf1;color:#063c81}
+:focus-visible{outline:3px solid #3a81b6;outline-offset:3px}
+img{max-width:100%;height:auto}
+.container{width:min(var(--content-width),calc(100% - 44px))}
+.site-header{box-shadow:0 5px 24px rgba(6,60,129,.045)}
+.main-nav a[aria-current=page]{color:var(--blue-700)}
+.main-nav .nav-cta:hover,.btn-blue:hover{filter:brightness(1.08)}
+.btn:focus-visible,.nav-cta:focus-visible,.floating-whatsapp:focus-visible{outline:3px solid var(--blue-300);outline-offset:4px}
+:is(.service-card,.benefit,.google-review-card,.principle-card,.blog-card,.contact-card,.info-card){transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+:is(.service-card,.benefit,.google-review-card,.principle-card,.blog-card,.contact-card,.info-card):hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(6,60,129,.11);border-color:#c0ddf1}
+:is(input,select,textarea){max-width:100%}
+:is(input,select,textarea):focus{outline:0;border-color:var(--blue-500)!important;box-shadow:var(--focus-ring)}
+textarea{resize:vertical}
+button:disabled{cursor:not-allowed;opacity:.65}
+[id]{scroll-margin-top:108px}
+.site-footer a:focus-visible{color:#fff}
+@media(max-width:700px){.container{width:min(100% - 32px,560px)}.site-header{backdrop-filter:blur(12px)}.main-nav{max-height:calc(100dvh - 72px);overflow-y:auto}.main-nav a{font-size:14px}.section{scroll-margin-top:80px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
