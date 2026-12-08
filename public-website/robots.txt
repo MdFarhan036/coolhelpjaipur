@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mdfarhan036.github.io/coolhelpjaipur/sitemap.xml
+Sitemap: https://coolhelp.in/sitemap.xml
