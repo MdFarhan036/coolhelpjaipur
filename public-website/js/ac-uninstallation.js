@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", function () {
   const year = document.getElementById("currentYear");
 
@@ -10,7 +9,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (!form) return;
 
-  const status = document.getElementById("uninstallationFormMessage");
+  // Keep this ID in sync with the status paragraph in ac-uninstallation.html.
+  const status = document.getElementById("uninstallFormMessage");
 
   form.addEventListener("submit", function (event) {
     event.preventDefault();
@@ -21,19 +21,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const name = (data.get("name") || "").toString().trim();
     const phone = (data.get("phone") || "").toString().trim();
-    const area = (data.get("area") || "").toString().trim();
+    const reason = (data.get("reason") || "").toString().trim();
     const acType = (data.get("acType") || "").toString().trim();
-    const requirement = (data.get("requirement") || "").toString().trim();
     const details = (data.get("details") || "").toString().trim();
 
     const message = [
       "Hello Cool Help, I want to enquire about AC uninstallation in Jaipur.",
       `Name: ${name}`,
       `Mobile: ${phone}`,
-      `Area: ${area}`,
-      `AC Type: ${acType}`,
-      `Reason: ${requirement}`,
-      details ? `Additional Details: ${details}` : ""
+      reason ? `Reason for removal: ${reason}` : "",
+      acType ? `AC type: ${acType}` : "",
+      details ? `Location and additional details: ${details}` : ""
     ]
       .filter(Boolean)
       .join("\n");
