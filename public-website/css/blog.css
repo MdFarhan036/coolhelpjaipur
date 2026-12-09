@@ -99,3 +99,45 @@
  .article-hero:before{background:linear-gradient(90deg,rgba(5,48,101,.94),rgba(5,65,125,.72))}
  .article-hero .container{width:calc(100% - 36px)}
 }
+
+/* FINAL HERO COMPOSITION: mask the poster's baked-in title/logo and keep webpage copy clean. */
+.article-hero{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:hidden!important;
+  background-color:#063c81!important;
+  background-position:right center!important;
+  background-size:cover!important;
+  background-repeat:no-repeat!important;
+  min-height:520px!important;
+  padding:70px 0 76px!important;
+}
+.article-hero:before{
+  content:""!important;
+  display:block!important;
+  position:absolute!important;
+  inset:0!important;
+  z-index:0!important;
+  pointer-events:none!important;
+  background:linear-gradient(90deg,
+    #063c81 0%,
+    #063c81 38%,
+    rgba(6,60,129,.98) 47%,
+    rgba(6,60,129,.82) 56%,
+    rgba(6,60,129,.35) 68%,
+    rgba(6,60,129,.04) 82%,
+    rgba(6,60,129,0) 100%)!important;
+}
+.article-hero>.container{
+  position:relative!important;
+  z-index:2!important;
+  width:min(1100px,calc(100% - 44px))!important;
+}
+.article-hero-art{display:none!important}
+@media(max-width:700px){
+ .article-hero{min-height:540px!important;padding:48px 0 58px!important;background-position:68% center!important}
+ .article-hero:before{
+   background:linear-gradient(90deg,#063c81 0%,rgba(6,60,129,.97) 48%,rgba(6,60,129,.82) 68%,rgba(6,60,129,.35) 100%)!important;
+ }
+ .article-hero>.container{width:calc(100% - 36px)!important}
+}
