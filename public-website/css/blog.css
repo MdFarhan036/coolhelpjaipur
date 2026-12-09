@@ -33,3 +33,13 @@
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:900px){.blog-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.blog-hero{padding:58px 0 65px}.blog-hero h1{font-size:42px}.blog-hero p{font-size:13px}.blog-controls{padding:55px 0}.blog-heading-row{align-items:stretch;flex-direction:column}.blog-search{width:100%}.blog-grid{grid-template-columns:1fr}.blog-card-image{height:200px}.blog-cta{padding:45px 0}.blog-cta-inner{align-items:flex-start;flex-direction:column}}
+
+/* Individual blog thumbnails from the assets folder */
+.image-maintenance{background-image:url("../assets/01-ac-maintenance-before-summer-thumbnail.png");background-size:cover;background-position:center}
+.image-cooling{background-image:url("../assets/02-ac-running-not-cooling-thumbnail.png");background-size:cover;background-position:center}
+.image-leak{background-image:url("../assets/03-indoor-ac-water-leakage-thumbnail.png");background-size:cover;background-position:center}
+.image-buying{background-image:url("../assets/04-choose-right-ac-for-room-thumbnail.png");background-size:cover;background-position:center}
+.image-filter{background-image:url("../assets/05-clean-ac-filter-thumbnail.png");background-size:cover;background-position:center}
+.image-efficiency{background-image:url("../assets/06-save-ac-electricity-thumbnail.png");background-size:cover;background-position:center}
+.blog-card-image:before,.blog-card-image:after{display:none}
+.blog-card-image{background-size:cover;background-position:center}
