@@ -52,8 +52,8 @@
 @media(max-width:380px){.special-related-grid{grid-template-columns:1fr}}
 
 /* Individual service hero photography */
-.special-visual.visual-copper{background:linear-gradient(0deg,#063c8155,transparent 58%),url("../assets/assets/a_crisp_realistic_high_resolution_service_indust_original_coolhelp_logo.png") center/cover no-repeat}
-.special-visual.visual-used-ac{background:linear-gradient(0deg,#063c8155,transparent 58%),url("../assets/assets/a_realistic_indoor_service_scene_two_young_adult_original_coolhelp_logo.png") center/cover no-repeat}
-.special-visual.visual-rent{background:linear-gradient(0deg,#063c8155,transparent 58%),url("../assets/assets/a_crisp_realistic_service_technician_scene_in_a_c_original_coolhelp_logo.png") center/cover no-repeat}
-.special-visual.visual-ductable{background:linear-gradient(0deg,#063c8155,transparent 58%),url("../assets/assets/a_crisp_realistic_indoor_service_installation_sce_original_coolhelp_logo.png") center/cover no-repeat}
+.special-visual.visual-copper{background:linear-gradient(0deg,#063c8155,transparent 58%),url("../assets/a_crisp_realistic_high_resolution_service_indust_original_coolhelp_logo.png") center/cover no-repeat}
+.special-visual.visual-used-ac{background:linear-gradient(0deg,#063c8155,transparent 58%),url("../assets/a_realistic_indoor_service_scene_two_young_adult_original_coolhelp_logo.png") center/cover no-repeat}
+.special-visual.visual-rent{background:linear-gradient(0deg,#063c8155,transparent 58%),url("../assets/a_crisp_realistic_service_technician_scene_in_a_c_original_coolhelp_logo.png") center/cover no-repeat}
+.special-visual.visual-ductable{background:linear-gradient(0deg,#063c8155,transparent 58%),url("../assets/a_crisp_realistic_indoor_service_installation_sce_original_coolhelp_logo.png") center/cover no-repeat}
 .special-visual.visual-copper:before,.special-visual.visual-copper:after,.special-visual.visual-used-ac:before,.special-visual.visual-used-ac:after,.special-visual.visual-rent:before,.special-visual.visual-rent:after,.special-visual.visual-ductable:before,.special-visual.visual-ductable:after{display:none}
