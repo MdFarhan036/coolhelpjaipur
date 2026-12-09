@@ -62,8 +62,14 @@
 .detail-cassette{background-image:linear-gradient(135deg,#174d78,#3a81b6 55%,#c0ddf1)}
 .detail-ductable{background-image:linear-gradient(135deg,#063c81,#2c729f 55%,#87bbde)}
 
-/* Service-specific photography for the newly added services */
+/* Local service photography — matching files from assets/. */
+.detail-repair{background-image:url("../assets/a_crisp_realistic_indoor_service_repair_scene_in_original_coolhelp_logo.png")}
+.detail-install{background-image:url("../assets/a_crisp_realistic_indoor_service_installation_sce_original_coolhelp_logo.png")}
+.detail-uninstall{background-image:url("../assets/a_crisp_realistic_indoor_service_technical_scene_original_coolhelp_logo.png")}
+.detail-gas{background-image:url("../assets/a_crisp_realistic_high_resolution_close_up_servi_original_coolhelp_logo.png")}
+.detail-clean{background-image:url("../assets/a_realistic_well_lit_indoor_service_work_scene_in_original_coolhelp_logo.png")}
+.detail-amc{background-image:url("../assets/a_realistic_high_resolution_indoor_service_photo_original_coolhelp_logo.png")}
 .detail-copper{background-image:url("../assets/a_crisp_realistic_high_resolution_service_indust_original_coolhelp_logo.png")}
 .detail-used-ac{background-image:url("../assets/a_realistic_indoor_service_scene_two_young_adult_original_coolhelp_logo.png")}
 .detail-rent{background-image:url("../assets/a_crisp_realistic_service_technician_scene_in_a_c_original_coolhelp_logo.png")}
-.detail-ductable{background-image:url("../assets/a_crisp_realistic_indoor_service_installation_sce_original_coolhelp_logo.png")}
+.detail-ductable{background-image:url("../assets/ductable-ac-homepage.png")}
