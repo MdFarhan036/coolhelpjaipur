@@ -5,7 +5,7 @@
 .clean-hero h1 em,.clean-booking-copy h2 em{font-style:normal;color:#c0ddf1}
 .clean-hero-grid>div:first-child>p{max-width:540px;color:#e0f0fb;font-size:15px;line-height:1.8;margin:0 0 25px}
 .clean-trust{display:flex;flex-wrap:wrap;gap:20px;margin-top:24px;color:#d9edfa;font-size:11px;font-weight:700}
-.clean-hero-photo{height:400px;position:relative;border-radius:30px 30px 30px 100px;background:linear-gradient(0deg,#063c8150,transparent 60%),url("https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1100&q=85") center/cover;border:1px solid #ffffff70;box-shadow:0 25px 55px #001d3c44}
+.clean-hero-photo{height:400px;position:relative;border-radius:30px 30px 30px 100px;background:linear-gradient(0deg,#063c8150,transparent 60%),url("../assets/a_realistic_well_lit_indoor_service_work_scene_in_original_coolhelp_logo.png") center/cover;border:1px solid #ffffff70;box-shadow:0 25px 55px #001d3c44}
 .clean-photo-tag{position:absolute;left:-25px;bottom:22px;display:flex;align-items:center;gap:13px;background:#fff;color:#102b46;padding:14px 18px;border-radius:15px;box-shadow:0 12px 30px #001d3c30}
 .clean-photo-tag>span{font-size:22px;color:#0666a9;background:#eef7fc;padding:10px 13px;border-radius:11px}
 .clean-photo-tag b,.clean-photo-tag small{display:block}.clean-photo-tag b{font:800 13px Manrope}.clean-photo-tag small{font-size:10px;color:#60758a;margin-top:3px}
@@ -19,7 +19,7 @@
 .clean-card-grid article>span{width:46px;height:46px;border-radius:14px;background:#eef7fc;color:#0666a9;display:grid;place-items:center;font-size:23px}
 .clean-card-grid h3{font:800 15px Manrope;margin:17px 0 7px}.clean-card-grid p{font-size:11px;line-height:1.75;color:#60758a;margin:0}
 .clean-benefits{padding-top:85px;padding-bottom:90px}.clean-benefits-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
-.clean-benefits-photo{height:510px;border-radius:25px;background:url("https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1000&q=85") center/cover;box-shadow:0 18px 45px #063c8118}
+.clean-benefits-photo{height:510px;border-radius:25px;background:url("../assets/a_realistic_indoor_service_photo_in_cool_help_bran_original_coolhelp_logo.png") center/cover;box-shadow:0 18px 45px #063c8118}
 .clean-muted{font-size:13px;line-height:1.8;color:#60758a;margin:0 0 25px}
 .clean-benefit-list{border-left:1px solid #c0ddf1;padding-left:27px}
 .clean-benefit-list>div{display:flex;gap:17px;position:relative;padding-bottom:21px}.clean-benefit-list>div:last-child{padding-bottom:0}
