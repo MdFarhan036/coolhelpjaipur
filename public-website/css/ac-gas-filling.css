@@ -5,7 +5,7 @@
 .gas-hero h1 em,.gas-booking-copy h2 em{font-style:normal;color:#c0ddf1}
 .gas-hero-grid>div:first-child>p{max-width:540px;color:#e0f0fb;font-size:15px;line-height:1.8;margin:0 0 25px}
 .gas-trust{display:flex;flex-wrap:wrap;gap:20px;margin-top:24px;color:#d9edfa;font-size:11px;font-weight:700}
-.gas-hero-image{height:400px;position:relative;border-radius:30px 30px 30px 100px;background:linear-gradient(0deg,#063c8150,transparent 60%),url("https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1100&q=85") center/cover;border:1px solid #ffffff70;box-shadow:0 25px 55px #001d3c44}
+.gas-hero-image{height:400px;position:relative;border-radius:30px 30px 30px 100px;background:linear-gradient(0deg,#063c8150,transparent 60%),url("../assets/a_crisp_realistic_high_resolution_close_up_servi_original_coolhelp_logo.png") center/cover;border:1px solid #ffffff70;box-shadow:0 25px 55px #001d3c44}
 .gas-image-label{position:absolute;left:-25px;bottom:22px;display:flex;align-items:center;gap:13px;background:#fff;color:#102b46;padding:14px 18px;border-radius:15px;box-shadow:0 12px 30px #001d3c30}
 .gas-image-label>span{font:800 15px Manrope;color:#0666a9;background:#eef7fc;padding:13px;border-radius:11px}
 .gas-image-label b,.gas-image-label small{display:block}.gas-image-label b{font:800 13px Manrope}.gas-image-label small{font-size:10px;color:#60758a;margin-top:3px}
@@ -19,7 +19,7 @@
 .gas-sign-grid article>span{width:46px;height:46px;border-radius:14px;background:#eef7fc;color:#0666a9;display:grid;place-items:center;font-size:23px}
 .gas-sign-grid h3{font:800 15px Manrope;margin:17px 0 7px}.gas-sign-grid p{font-size:11px;line-height:1.75;color:#60758a;margin:0}
 .gas-process{padding-top:85px;padding-bottom:90px}.gas-process-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
-.gas-process-photo{height:510px;border-radius:25px;background:url("https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1000&q=85") center/cover;box-shadow:0 18px 45px #063c8118}
+.gas-process-photo{height:510px;border-radius:25px;background:url("../assets/a_realistic_high_resolution_photo_of_an_indoor_hv_original_coolhelp_logo.png") center/cover;box-shadow:0 18px 45px #063c8118}
 .gas-steps{border-left:1px solid #c0ddf1;padding-left:27px;margin-top:27px}
 .gas-steps>div{display:flex;gap:17px;position:relative;padding-bottom:22px}.gas-steps>div:last-child{padding-bottom:0}
 .gas-steps>div>b{flex:0 0 40px;height:40px;margin-left:-47px;border:4px solid #fff;border-radius:12px;background:#eef7fc;color:#0666a9;display:grid;place-items:center;font:800 11px Manrope;box-shadow:0 0 0 1px #c0ddf1}
