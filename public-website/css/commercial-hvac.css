@@ -5,7 +5,7 @@
 .commercial-hero h1 em,.commercial-enquiry-copy h2 em{font-style:normal;color:#c0ddf1}
 .commercial-hero-grid>div:first-child>p{max-width:540px;color:#e0f0fb;font-size:15px;line-height:1.8;margin:0 0 25px}
 .commercial-trust{display:flex;flex-wrap:wrap;gap:20px;margin-top:24px;color:#d9edfa;font-size:11px;font-weight:700}
-.commercial-hero-photo{height:400px;position:relative;border-radius:30px 30px 30px 100px;background:linear-gradient(0deg,#063c8150,transparent 60%),url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85") center/cover;border:1px solid #ffffff70;box-shadow:0 25px 55px #001d3c44}
+.commercial-hero-photo{height:400px;position:relative;border-radius:30px 30px 30px 100px;background:linear-gradient(0deg,#063c8150,transparent 60%),url("../assets/a_realistic_high_resolution_commercial_service_ph_original_coolhelp_logo.png") center/cover;border:1px solid #ffffff70;box-shadow:0 25px 55px #001d3c44}
 .commercial-photo-card{position:absolute;left:-25px;bottom:22px;display:flex;align-items:center;gap:13px;background:#fff;color:#102b46;padding:14px 18px;border-radius:15px;box-shadow:0 12px 30px #001d3c30}
 .commercial-photo-card>span{font-size:22px;color:#0666a9;background:#eef7fc;padding:10px 13px;border-radius:11px}
 .commercial-photo-card b,.commercial-photo-card small{display:block}.commercial-photo-card b{font:800 13px Manrope}.commercial-photo-card small{font-size:10px;color:#60758a;margin-top:3px}
@@ -19,7 +19,7 @@
 .commercial-space-grid article>span{width:46px;height:46px;border-radius:14px;background:#eef7fc;color:#0666a9;display:grid;place-items:center;font-size:23px}
 .commercial-space-grid h3{font:800 15px Manrope;margin:17px 0 7px}.commercial-space-grid p{font-size:11px;line-height:1.75;color:#60758a;margin:0}
 .commercial-services{padding-top:85px;padding-bottom:90px}.commercial-services-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
-.commercial-services-photo{height:510px;border-radius:25px;background:url("https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=85") center/cover;box-shadow:0 18px 45px #063c8118}
+.commercial-services-photo{height:510px;border-radius:25px;background:url("../assets/a_realistic_high_resolution_photo_of_an_indoor_hva_original_coolhelp_logo.png") center/cover;box-shadow:0 18px 45px #063c8118}
 .commercial-muted{font-size:13px;line-height:1.8;color:#60758a;margin:0 0 22px}
 .commercial-service-list{border-top:1px solid #dceaf4}
 .commercial-service-list>a{display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid #dceaf4}
