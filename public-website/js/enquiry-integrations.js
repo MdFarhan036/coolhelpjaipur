@@ -201,7 +201,7 @@
         body: JSON.stringify(payload),
         keepalive: true
       }).then(() => {
-        status.textContent = "Thank you! Your feedback request was sent. Please contact Cool Help if you need a follow-up.";
+        status.textContent = "Thank you. Your feedback submission was attempted, but this page cannot confirm that it was saved. Please contact Cool Help if you need confirmation.";
         form.reset();
         submit.textContent = "Submit Feedback";
         submit.disabled = false;
@@ -303,8 +303,8 @@
 
     if (status) {
       status.textContent = googleSent
-        ? "WhatsApp is opening. Your enquiry is also being submitted to Google Sheets and email."
-        : "WhatsApp is opening. Google Sheets and email integration needs configuration.";
+        ? "WhatsApp is opening. Please tap Send there to contact Cool Help. The website is also attempting to record your enquiry, but this page cannot confirm that it was saved."
+        : "WhatsApp is opening. Please tap Send there to contact Cool Help. The website could not start the Google Sheets submission; please contact Cool Help directly if needed.";
     }
   }, true);
 
